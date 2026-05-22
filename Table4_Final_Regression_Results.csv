@@ -1,0 +1,8 @@
+Model,Coef.,p-value,AME,N,Sig.
+M1: Bivariate (COW dip),-0.0601,0.0,NaN,622821,***
+M2: Bivariate (Severe dip),-0.1044,0.0,NaN,622821,***
+M3: + log(trade) + year,0.0833,0.0,0.036057,622821,***
+M4: + log(trade) + year,0.1421,0.0,0.036726,622821,***
+M5: Lagged COW dip,0.0845,0.0,0.036207,607676,***
+M6: Probit (COW dip),0.0519,0.0,0.036131,622821,***
+M7: Excl. spike years,0.0864,0.0,0.036128,593583,***
